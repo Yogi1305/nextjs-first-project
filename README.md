@@ -1,3 +1,35 @@
+## How to Create a Next.js Project
+
+Follow these steps to create a new Next.js project:
+
+1. **Install Node.js** (if not already installed):
+	- Download from [nodejs.org](https://nodejs.org/)
+
+2. **Open your terminal and run:**
+	```sh
+	npx create-next-app@latest my-nextjs-app
+	```
+	Replace `my-nextjs-app` with your desired project name.
+
+3. **Navigate into your project folder:**
+	```sh
+	cd my-nextjs-app
+	```
+
+4. **Start the development server:**
+	```sh
+	npm run dev
+	```
+	The app will be running at [http://localhost:3000](http://localhost:3000).
+
+5. **For TypeScript support:**
+	Add `--typescript` to the create command:
+	```sh
+	npx create-next-app@latest my-nextjs-app --typescript
+	```
+
+For more info, visit the [Next.js documentation](https://nextjs.org/docs).
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
