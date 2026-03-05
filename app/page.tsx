@@ -1,5 +1,6 @@
 import Link from "next/link";
-import Home1 from "./component/Home1";
+import User from "./user/page";
+// import Home1 from "./component/Home1";
 
 export default function Home() {
   // console.log("i am in home page")
@@ -8,8 +9,9 @@ export default function Home() {
     <div className="bg-green-300 text-red-600  flex justify-center items-center w-full h-screen">
        <p>this is my first next js app</p>
     </div>
-    <Home1 />
+    {/* <Home1 /> */}
     <Link href={'/about'}>about</Link>
+     <User/>
     </main>
   );
 }
